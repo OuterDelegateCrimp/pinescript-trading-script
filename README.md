@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/755BzkAm50a4ZtRH9)
 
 </div>
 
@@ -221,7 +221,7 @@
 
 <div align="center">
 
-[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/755BzkAm50a4ZtRH9)
 
 </div>
 
@@ -317,7 +317,7 @@ Yes — real-time execution is supported.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/ftDMy7dUSvQxuPrjd)
+[![Download PineScript Trading Script](https://img.shields.io/badge/📥_DOWNLOAD_NOW-e17055?style=for-the-badge&logo=github)](https://share.google/755BzkAm50a4ZtRH9)
 
 </div>
 
